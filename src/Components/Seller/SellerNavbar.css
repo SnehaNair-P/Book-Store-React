@@ -1,0 +1,155 @@
+.Navbar-seller{
+    background-color:teal;
+    display: flex;
+}
+.logo-seller{
+    display: flex;
+    margin-left: 50px;
+}
+.logo-seller h1{
+    color: powderblue;
+    font-size: 50px;
+    font-family: cursive;
+    display: flex;
+    margin-left: 8px;
+    margin-top: 25px;
+}
+.logo-seller h5{
+    color: whitesmoke;
+    font-size: 12px;
+    display: flex;
+    flex-direction: row;
+    letter-spacing: 1px;
+    margin-left: 70px;
+    margin-top: -10px;
+}
+.logo-img-seller{
+    margin-bottom: 20px;
+}
+.logo-seller img{
+    width: 100px;
+    margin-top: 25px;
+}
+.list-seller{
+    display: flex;
+    gap: 45px;
+    font-size: 20px;
+    margin-top: 60px;
+    margin-left: 475px;
+}
+.list-seller a{
+    color: whitesmoke;
+    text-decoration: none;
+}
+.logout-seller button{
+    border-radius: 12%;
+    border: 1px none;
+    margin-top: 54px;
+    margin-left: 45px;
+    width: 80px;
+    height: 40px;
+    background-color: powderblue;
+    color: teal;
+}
+.map-seller{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.profile-icon-seller {
+  display: flex;
+  align-items: center;
+  margin-left: 25px;
+}
+
+.profile-icon-seller img {
+  border: 2px solid #ddd;
+  transition: 0.3s;
+}
+
+.profile-icon-seller img:hover {
+  border-color: teal;
+}
+.listseller{
+    display: flex;
+}
+/* Hamburger icon (3 lines) */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  margin-right: 20px;
+}
+
+.hamburger span {
+  height: 3px;
+  width: 25px;
+  background: white;
+  margin: 4px 0;
+  border-radius: 2px;
+}
+
+/* Mobile dropdown */
+.mobile-menu {
+  display: flex;
+  flex-direction: column;
+  background: teal;
+  padding: 15px;
+  gap: 15px;
+  text-align: center;
+}
+
+.mobile-menu a, 
+.mobile-menu button {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.mobile-menu .profile-icon-seller {
+  margin: 10px auto;
+}
+
+.mobile-menu .profile-icon-seller img {
+  border: 2px solid white;
+}
+
+
+
+/* ############################################## media query phone ################################################################# */
+
+@media only screen and (max-width: 576px) {
+.listseller{
+    display: none;
+}
+.hamburger {
+    display: flex;
+    margin-left: 25px;
+}
+
+}
+
+
+
+/* ################################# Media query tab ############################### */
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+.list-seller{
+     margin-left: 35px;
+     gap: 12px;
+}
+.profile-icon-seller {
+    margin-left: 12px;
+}
+.logout-seller button {
+    margin-left: 16px;
+}
+.logo-seller h1 {
+    margin-top: 42px;
+}
+.logo-seller img {
+    margin-top: 34px;
+}
+
+}

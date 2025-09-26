@@ -1,0 +1,15 @@
+.modal-title {
+    margin-left: 139px;
+    color: teal;
+    font-family: system-ui;
+    font-size: 40px;
+}
+
+
+/* ############################################## media query phone ################################################################# */
+
+@media only screen and (max-width: 576px) {
+    .modal-title {
+     margin-left: 50px;
+    }
+}

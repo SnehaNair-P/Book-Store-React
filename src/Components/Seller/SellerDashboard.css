@@ -1,0 +1,111 @@
+/* Drawer overall style */
+.seller-drawer {
+  width: 350px; /* drawer width */
+  background: #f9f9f9;
+  box-shadow: -2px 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.offcanvas-title{
+    color: #198754;
+    font-size: 34px;
+    margin-left: 80px;
+    margin-top: 2px;
+}
+
+/* Profile container */
+.seller-profile {
+  text-align: center;
+  padding: 50px;
+}
+
+/* Avatar */
+.seller-foto {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid #4caf50; /* green border */
+}
+
+/* Name */
+.seller-name {
+  font-size: 45px;
+  font-weight: 600;
+  color: #333;
+  margin: 10px 0 5px;
+}
+
+/* Email */
+.seller-email {
+  font-size: 24px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Button */
+.add-product-btn {
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 10px 20px;
+  margin-top: 10px;
+}
+
+
+
+.profile-pic-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.seller-foto {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border: 3px solid #4caf50;
+}
+
+
+
+.edit-icon {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  background: #4caf50;
+  color: white;
+  border-radius: 50%;
+  padding: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.edit-icon:hover {
+  background: #45a049;
+}
+
+.upload-btn {
+  margin-top: 10px;
+  border-radius: 6px;
+}
+
+.custom-backdrop {
+  background-color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.modal-title{
+    margin-left: 100px;
+    color: #198754;
+    font-family: system-ui;
+    font-size: 34px;
+}
+.form-label {
+    margin-bottom: .5rem;
+    font-size: 20px;
+    font-family: system-ui;
+    color: dimgrey;
+}

@@ -1,0 +1,155 @@
+.cart-Navbar {
+  width: 100%;              
+  display: flex;
+  background-color: teal;   
+  padding: 10px 30px;      
+  box-sizing: border-box;
+
+}
+
+.cart-logo {
+    display: flex;
+    margin-left: 50px;
+}
+
+.cart-logo-img img {
+    width: 100px;
+    margin-top: 25px;
+}
+
+.cart-logo-name h1 {
+    color: powderblue;
+    font-size: 50px;
+    font-family: cursive;
+    display: flex;
+    margin-left: 8px;
+    margin-top: 25px;
+}
+
+.cart-logo-name h5 {
+    color: whitesmoke;
+    font-size: 12px;
+    display: flex;
+    flex-direction: row;
+    letter-spacing: 1px;
+    margin-left: 70px;
+    margin-top: -10px;
+}
+
+.cart-list {
+    display: flex;
+    gap: 45px;
+    font-size: 20px;
+    margin-top: 60px;
+    margin-left: 475px;   
+   
+}
+
+.cart-list a {
+      color: whitesmoke;
+    text-decoration: none;
+}
+/* Hamburger */
+.cart-hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+.cart-hamburger span {
+  height: 3px;
+  width: 25px;
+  background: white;
+  margin: 4px 0;
+  border-radius: 2px;
+}
+
+/* ################################# Media query phone ############################### */
+@media only screen and (max-width: 576px) {
+  .cart-list {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 10px;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+    background-color: teal;
+    border-radius: 8px;
+    margin-top: 0; 
+    margin-left: 0; 
+  }
+
+  .cart-list.active {
+    display: flex;
+    z-index: 100; /* ensure it's on top */
+  }
+
+  .cart-hamburger {
+    display: flex;
+    margin-top: 47px;
+    margin-left: 50px;
+  }
+
+  .cart-logo {
+    margin-left: 0;
+  }
+  .cart-logo-name h1 {
+    font-size: 42px;
+    margin-top: 35px;
+  }
+  .cart-logo-img img {
+    width: 90px;
+}
+  .row{
+    max-width: 430px !important;
+    padding: 10px 35px;
+    margin-left: 1px;
+  }
+}
+
+/* ################################# Media query tab ############################### */
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  .cart-list {
+    display: none;
+    position: absolute;
+    top: 70px;       
+    right: 20px;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+    background-color: teal;
+    border-radius: 8px;
+    margin-top: 0;   
+    margin-left: 0;
+  }
+
+  .cart-list.active {
+    display: flex;
+    z-index: 100;   
+  }
+
+  .cart-hamburger {
+    display: flex;
+    margin-left: auto;
+    margin-top: 47px; 
+  }
+
+  .cart-logo {
+    margin-left: 20px; 
+  }
+
+  .cart-list a {
+    font-size: 18px;
+  }
+  .row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 20px; 
+    max-width: 90%; 
+    /* margin: auto;   
+    padding: 10px 35px;  */
+  }
+}
+

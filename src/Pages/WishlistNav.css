@@ -1,0 +1,119 @@
+.wish-Navbar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background-color: teal;
+  padding: 10px 30px;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 10;
+}
+
+.wish-logo {
+  display: flex;
+  margin-left: 20px;
+}
+
+.wish-logo-img img {
+  width: 100px;
+  margin-top: 18px;
+}
+
+.wish-logo-name h1 {
+  color: powderblue;
+  font-size: 50px;
+  font-family: cursive;
+  margin-left: 8px;
+  margin-top: 20px;
+}
+
+.wish-logo-name h5 {
+  color: whitesmoke;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-left: 70px;
+  margin-top: -10px;
+}
+
+.wish-list {
+  display: flex;
+  gap: 45px;
+  font-size: 20px;
+  margin-left: auto;
+}
+
+.wish-list a {
+  color: whitesmoke;
+  text-decoration: none;
+}
+
+/* Hamburger */
+.wish-hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+.wish-hamburger span {
+  height: 3px;
+  width: 25px;
+  background: white;
+  margin: 4px 0;
+  border-radius: 2px;
+}
+
+/* ################################# Media query phone ############################### */
+@media only screen and (max-width: 576px) {
+  .wish-list {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 10px;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+    background-color: teal;
+    border-radius: 8px;
+  }
+  .wish-Navbar {
+    padding-left: 0;
+  }
+  .wish-list.active {
+    display: flex;
+  }
+
+  .wish-hamburger {
+    display: flex;
+    margin-left: 25px;
+  }
+  .wish-logo-img img {
+    width: 90px;
+  }
+}
+
+/* ################################# Media query tab ############################### */
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  .wish-list {
+    display: none;
+    position: absolute;
+    top: 80px;
+    right: 20px;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    background-color: teal;
+    border-radius: 8px;
+  }
+
+  .wish-list.active {
+    display: flex;
+  }
+
+  .wish-hamburger {
+    display: flex;
+  }
+}
+
+
+

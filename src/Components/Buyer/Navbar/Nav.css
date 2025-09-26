@@ -1,0 +1,152 @@
+.Navbar{
+    background-color:teal;
+    display: flex;
+}
+.logo{
+    display: flex;
+    margin-left: 50px;
+}
+.logo h1{
+    color: powderblue;
+    font-size: 50px;
+    font-family: cursive;
+    display: flex;
+    margin-left: 8px;
+    margin-top: 25px;
+}
+.logo h5{
+    color: whitesmoke;
+    font-size: 12px;
+    display: flex;
+    flex-direction: row;
+    letter-spacing: 1px;
+    margin-left: 70px;
+    margin-top: -10px;
+}
+.logo-img{
+    margin-bottom: 20px;
+}
+.logo img{
+    width: 100px;
+    margin-top: 25px;
+}
+.list{
+    display: flex;
+    gap: 45px;
+    font-size: 20px;
+    margin-top: 60px;
+    margin-left: 475px;
+}
+.list a{
+    color: whitesmoke;
+    text-decoration: none;
+}
+.logout button{
+    border-radius: 12%;
+    border: 1px none;
+    margin-top: 54px;
+    margin-left: 45px;
+    width: 80px;
+    height: 40px;
+    background-color: powderblue;
+    color: teal;
+}
+.map{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+/* Hamburger Styles */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  margin-left: 20px;
+}
+
+.hamburger span {
+  height: 3px;
+  width: 25px;
+  background: white;
+  margin: 4px 0;
+  border-radius: 2px;
+}
+
+/* ################################# Media query phone ############################### */
+@media only screen and (max-width: 576px) {
+  .list {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 10px;
+    background-color: teal;
+    flex-direction: column;
+    gap: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    z-index: 9999;  /* ✅ forces menu on top */
+  }
+    .list.active {
+    display: flex;
+  }
+.logo{
+    margin-left: 20px;
+}
+.logo img{
+    width: 80px;
+    margin-top: 25px;
+}
+
+  .list.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+    margin-top: 38px;
+  }
+
+  .logo h1 {
+    font-size: 32px;
+    margin-top: 35px;
+  }
+  .logo h5 {
+    margin-left: 45px;
+  }
+  .logout button {
+    margin-top: 42px;
+    margin-left: 35px;
+    width: 70px;
+    height: 30px;
+  }
+
+}
+
+/* ################################# Media query tab ############################### */
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  .list {
+    display: flex;
+    position: absolute;
+    top: 80px;
+    right: 20px;
+    background-color: teal;
+    flex-direction: column;
+    gap: 25px;
+    padding: 20px;
+    border-radius: 8px;
+    z-index: 9999;  /* ✅ forces menu on top */
+  }
+
+  .list.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+    /* margin-top: 57px;
+    margin-left: 40px; */
+  }
+  .logout button {
+    margin-left: 175px;
+  }
+}
