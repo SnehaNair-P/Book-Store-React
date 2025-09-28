@@ -1,0 +1,138 @@
+.about-us-page {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Hero Section */
+.hero-section {
+  background: url('../Pages/Images/aboutus.jpg') center/cover repeat;
+  color: white;
+  padding: 120px 20px;
+  height: 500px;
+  background-position: bottom;
+}
+
+.hero-section h1 {
+  font-size: 5rem;
+  margin-bottom: 15px;
+  font-family: cursive;
+  color: white ;
+  margin-top: 100px;
+}
+
+.hero-section p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: white;
+  font-family: cursive;
+}
+
+/* Story Section */
+.story-section {
+  padding: 80px 20px;
+}
+
+.story-section h2 {
+  font-size: 3.2rem;
+  margin-bottom: 20px;
+}
+
+.story-section p{
+    font-size: 20px;
+}
+/* Mission Section */
+.mission-section {
+  background-color: #f8f9fa;
+  padding: 60px 20px;
+}
+
+.mission-section h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+/* Team Section */
+.team-section {
+  padding: 80px 20px;
+}
+
+.team-card img {
+  height: 250px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+/* CTA Section */
+.cta-section {
+  background-color: #d4edda;
+  padding: 60px 20px;
+}
+
+.cta-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+
+
+/* --------------------------------------- Phone --------------------------------------- */
+@media only screen and (max-width: 576px) {
+  .hero-section {
+    padding: 60px 10px;
+  }
+  .hero-section h1{
+    margin-top: 35px;
+    font-size: 68px;
+    margin-bottom: 40px;
+  }
+  .story-section .row {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .story-section h2 {
+    font-size: 2rem;
+  }
+  .story-section p {
+    font-size: 1rem;
+  }
+  .story-section img {
+    max-width: 100%;
+  }
+  .mission-section h2, .cta-section h2 {
+    font-size: 1.5rem;
+  }
+}
+
+/* ---------------------------------- Tablet ------------------------------------------ */
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  .hero-section {
+    padding: 80px 15px;
+  }
+  .hero-section h1{
+    margin-top: 25px;
+  }
+
+  .story-section .row {
+    flex-direction: row;
+    text-align: left;
+  }
+  .story-section h2 {
+    font-size: 2.5rem;
+  }
+  .story-section p {
+    font-size: 1.1rem;
+  }
+  .story-section img {
+    max-width: 300px;
+  }
+  .mission-section h2, .cta-section h2 {
+    font-size: 1.75rem;
+  }
+  .col-md-6 {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+  .row {
+    max-width: 100%;
+  }
+}

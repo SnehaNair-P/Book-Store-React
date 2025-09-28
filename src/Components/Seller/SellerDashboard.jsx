@@ -4,8 +4,6 @@ import api from "../../utils/BaseUrl.js";
 import "./SellerDashboard.css";
 import defaultFoto from "../Buyer/Navbar/Images/profile.png";
 import AddProductModal from "./AddProduct.jsx";
-// import Products from "../Buyer/Products/Products.jsx";
-// import ProductsCard from "../Buyer/Products/ProductCard.jsx";
 
 function SellerDashboardDrawer({ show, handleClose }) {
   const [seller, setSeller] = useState(null);

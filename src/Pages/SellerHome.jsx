@@ -5,6 +5,8 @@ import api from "../utils/BaseUrl.js";
 import { Card, Button } from "react-bootstrap";
 import { useNavigate } from "react-router-dom";
 import SellerBookEditModal from "../Components/Seller/SellerEdit.jsx";
+import Pagination from "@mui/material/Pagination";
+import Stack from "@mui/material/Stack";
 import "./SellerHome.css";
 
 function SellerHome() {
@@ -19,7 +21,11 @@ function SellerHome() {
   const [showDeleteModal, setShowDeleteModal] = useState(false);
   const [bookToDelete, setBookToDelete] = useState(null);
   const [deleteMessage, setDeleteMessage] = useState("");
-  const [deleteMessageType, setDeleteMessageType] = useState(""); 
+  const [deleteMessageType, setDeleteMessageType] = useState("");
+
+  // Pagination states
+  const [currentPage, setCurrentPage] = useState(1);
+  const itemsPerPage = 8; // number of books per page
 
   const handleEdit = (book) => {
     setEditBook(book);
@@ -49,8 +55,8 @@ function SellerHome() {
   const handleDelete = async () => {
     try {
       await api.delete(`/seller/${bookToDelete}`, {
-  headers: { Authorization: `Bearer ${token}` }
-});
+        headers: { Authorization: `Bearer ${token}` },
+      });
 
       setBooks((prevBooks) =>
         prevBooks.filter((b) => b._id !== bookToDelete)
@@ -72,16 +78,24 @@ function SellerHome() {
     }
   };
 
+  // ✅ Pagination logic
+  const indexOfLastItem = currentPage * itemsPerPage;
+  const indexOfFirstItem = indexOfLastItem - itemsPerPage;
+  const currentBooks = books.slice(indexOfFirstItem, indexOfLastItem);
+  const totalPages = Math.ceil(books.length / itemsPerPage);
+
+  const handlePageChange = (event, value) => {
+    setCurrentPage(value);
+  };
+
   return (
     <div className="seller-home">
       <SellerNavbar isLoggedIn={!!token} onLogout={handleLogout} />
 
-      {/* <h3 className="mt-4">Your Books</h3> */}
-
-      <div  className="seller-books" style={{ padding: "30px 58px" }}>
-        {books.length > 0 ? (
-          books.map((book) => (
-            <Card key={book._id} style={{ width: "20rem" }}>
+      <div className="seller-books" style={{ padding: "30px 58px" }}>
+        {currentBooks.length > 0 ? (
+          currentBooks.map((book) => (
+            <Card key={book._id} style={{ width: "100%" }}>
               <Card.Img
                 variant="top"
                 src={
@@ -141,6 +155,20 @@ function SellerHome() {
           <p>No books found. Add your first one!</p>
         )}
       </div>
+
+      {/* ✅ Pagination UI */}
+      {totalPages > 1 && (
+        <Stack spacing={2} alignItems="center" sx={{ marginTop: 4, marginBottom: 4 }}>
+          <Pagination
+            count={totalPages}
+            page={currentPage}
+            onChange={handlePageChange}
+            color="primary"
+            variant="outlined"
+            shape="rounded"
+          />
+        </Stack>
+      )}
 
       {/* Edit Modal */}
       <SellerBookEditModal

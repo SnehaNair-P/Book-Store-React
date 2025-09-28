@@ -65,6 +65,28 @@
   border-radius: 2px;
 }
 
+.cart-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 cards per row */
+  gap: 20px;
+  justify-items: center;
+  padding: 20px;
+}
+
+/* Tablet: 2 cards per row */
+@media only screen and (max-width: 991px) {
+  .cart-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile: 1 card per row */
+@media only screen and (max-width: 576px) {
+  .cart-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
 /* ################################# Media query phone ############################### */
 @media only screen and (max-width: 576px) {
   .cart-list {
@@ -106,6 +128,9 @@
     max-width: 430px !important;
     padding: 10px 35px;
     margin-left: 1px;
+  }
+    .cart-grid {
+    grid-template-columns: repeat(1, 1fr);
   }
 }
 
@@ -150,6 +175,9 @@
     max-width: 90%; 
     /* margin: auto;   
     padding: 10px 35px;  */
+  }
+    .cart-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 

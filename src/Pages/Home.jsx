@@ -35,7 +35,7 @@ const handleLogout = () => {
   localStorage.removeItem("role");
   localStorage.removeItem("user");   // ✅ clear the user object
   setIsLoggedIn(false);
-  navigate("/"); // This will now render <Register /> because user = null
+  navigate("/"); 
 };
 
 

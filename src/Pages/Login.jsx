@@ -78,6 +78,7 @@ function LoginModal({ show, onHide, onLoginSuccess }) {
                 name="email"
                 placeholder="Enter Email"
                 className="form-control mb-2"
+                autoComplete="off"
               />
               <ErrorMessage
                 name="email"
@@ -91,6 +92,7 @@ function LoginModal({ show, onHide, onLoginSuccess }) {
                 name="password"
                 placeholder="Enter Password"
                 className="form-control mb-2"
+                autoComplete="New-Password"
               />
               <ErrorMessage
                 name="password"

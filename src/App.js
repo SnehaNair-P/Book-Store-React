@@ -10,6 +10,7 @@ import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import WishlistPage from "./Pages/WishlistPage";
 import CartPage from './Pages/Cart.jsx';
+import AboutUs from './Pages/AboutUs.jsx';
 
 
 
@@ -119,6 +120,16 @@ function App() {
             )
           }
         />
+        <Route
+  path="/about"
+  element={
+    user ? (
+      user.role === "buyer" || user.role === "seller" ? <AboutUs /> : <Navigate to="/" replace />
+    ) : (
+      <Navigate to="/" replace />
+    )
+  }
+/>
       </Routes>
 
       {/* toast container */}

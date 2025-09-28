@@ -1,6 +1,6 @@
 .seller-books {
   display: grid;
-  grid-template-columns: repeat(1, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 30px;
 }
 /* ############################################## media query phone ################################################################# */
@@ -12,6 +12,11 @@
   .logo-seller h1 {
     font-size: 40px !important;
   } 
+  .seller-books {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 30px;
+}
 }
 
 

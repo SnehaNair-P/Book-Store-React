@@ -19,7 +19,7 @@ function Footer(){
             </div>
             <div className='footer-list-seller'>
                 <a href="/seller-home">Home</a>
-                <a href="about">About us</a>
+                <a href="/about">About us</a>
                 <a href="/SellerContact">Contact Us</a>
             </div>
             <div className='Social-media-seller'>
