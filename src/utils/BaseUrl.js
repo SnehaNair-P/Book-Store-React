@@ -1,28 +1,9 @@
-// import axios from "axios"
-
-// const api = axios.create({
-   
-//     baseURL: "http://localhost:4000/api",
-//     withCredentials: true,
-// });
-
-// api.interceptors.request.use(
-
-//     function (config) {
-
-//         return config;
-//     }
-
-// )
-// api.interceptors.request.use(
-
-// )
-// export default api;
 
 import axios from "axios";
 
 const api = axios.create({
-    baseURL: "http://localhost:4000/api", // backend base URL
+    baseURL: ["http://localhost:4000/api",
+    "book-store-backend-brown-two.vercel.app"], // backend base URL
     withCredentials: true,                 // include cookies if needed
 });
 
